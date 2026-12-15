@@ -13,5 +13,6 @@ def are_ordered(numbers):
         
 
 print(are_ordered([1, 2, 5, 8])) # True
+print(are_ordered([4, 3])) # False
 print(are_ordered([1, 5, 2, 8])) # False
 print(are_ordered([])) # False
