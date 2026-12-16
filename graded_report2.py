@@ -15,6 +15,18 @@ def grade_report(score):
     if score < 0 or score > 100:
         return "score must be between 0 and 100"
 
+    if score >= 90 or <= 100:
+        return "A"
+
+    if score >=80 or <=89:
+        return "B"
+    
+    if score >=70 or <79:
+        return "C"
+
+    if score <= 60 or 69: 
+        return "D"
+
 def test_input_is_not_below_0_or_over_100():
     assert grade_report(500) == "score must be between 0 and 100"
     assert grade_report(-44) == "score must be between 0 and 100"
