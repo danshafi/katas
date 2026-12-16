@@ -14,10 +14,6 @@ def shift_vowels(text, shift):
 
     return shifted_text
 
-
-
-
-
 # test suite
 
 def test_empty_str_input_gives_empty_string():
