@@ -22,7 +22,7 @@ def remove_duplicates(numbers):
     return unique_nums
 
 print(remove_duplicates([1, 2, 2, 3, 1, 4]))
-print(remove_duplicates([1, 10, 9, 9, 8, 9, 9])) # [1, 8, 9, 10]
+print(remove_duplicates([1, 10, 9, 9, 8, 9, 9]))
 print(remove_duplicates(1345))
 print(remove_duplicates([1]))
 
@@ -34,3 +34,17 @@ def test_if_numbers_is_a_list():
 
 def test_if_numbers_has_a_length_greater_than_1():
     assert remove_duplicates([1]) == "The Numbers list length must be greater than 1"
+
+def test_removes_duplicates_and_sorts():
+    assert remove_duplicates([1, 2, 2, 3, 1, 4]) == [1, 2, 3, 4]
+    assert remove_duplicates([1, 10, 9, 9, 8, 9, 9]) == [1, 8, 9, 10]
+
+def test_minimum_valid_length_of_two():
+    assert remove_duplicates([5, 5]) == [5]
+    assert remove_duplicates([7, 2]) == [2, 7]
+
+def test_empty_list_returns_length_message():
+    assert remove_duplicates([]) == "The Numbers list length must be greater than 1"
+
+def test_negative_numbers_and_zeros():
+    assert remove_duplicates([0, -1, 0, -1, 2]) == [-1, 0, 2]
